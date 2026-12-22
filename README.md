@@ -1,4 +1,2 @@
 # wildfire-susceptibility-model
-Random Forest wildfire susceptibility model for my YSTE project, ForestShield, scoring regional fire risk from weather, vegetation, topography, and infrastructure data.
-
-Environmental risk-classification module for ForestShield, a dual-model autonomous wildfire monitoring system. Trains and evaluates a Random Forest classifier using historical meteorological, land-cover/vegetation, terrain, and infrastructure features (e.g., EFFIS, Met Éireann, Tailte Éireann, and OpenStreetMap) to prioritize high-risk zones prior to UAV monitoring.
+Aerial fire-detection module for ForestShield, a dual-model autonomous wildfire monitoring system. Uses a ResNet50 convolutional neural network trained on RGB and thermal wildfire imagery to classify aerial photos taken by the ForestShield drone as fire or no-fire using a Raspberry Pi for sending images to a Flask server for classification.
